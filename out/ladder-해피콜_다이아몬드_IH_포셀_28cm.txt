@@ -1,0 +1,6 @@
+query: 해피콜 다이아몬드 IH 포셀 28cm
+url: https://www.coupang.com/np/search?q=%ED%95%B4%ED%94%BC%EC%BD%9C%20%EB%8B%A4%EC%9D%B4%EC%95%84%EB%AA%AC%EB%93%9C%20IH%20%ED%8F%AC%EC%85%80%2028cm
+trace: requests:http_403,curl:http_403,fetcher:http_403,playwright:http_403,dynamic:error,stealth:error
+method: None
+status: 403
+

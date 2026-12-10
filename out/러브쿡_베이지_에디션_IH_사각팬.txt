@@ -1,0 +1,6 @@
+query: 러브쿡 베이지 에디션 IH 사각팬
+url: https://www.coupang.com/np/search?q=%EB%9F%AC%EB%B8%8C%EC%BF%A1%20%EB%B2%A0%EC%9D%B4%EC%A7%80%20%EC%97%90%EB%94%94%EC%85%98%20IH%20%EC%82%AC%EA%B0%81%ED%8C%AC
+title: Access Denied
+blocked: True
+
+--- relevant lines ---

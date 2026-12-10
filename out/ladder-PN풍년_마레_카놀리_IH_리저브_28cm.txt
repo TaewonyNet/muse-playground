@@ -1,0 +1,6 @@
+query: PN풍년 마레 카놀리 IH 리저브 28cm
+url: https://www.coupang.com/np/search?q=PN%ED%92%8D%EB%85%84%20%EB%A7%88%EB%A0%88%20%EC%B9%B4%EB%86%80%EB%A6%AC%20IH%20%EB%A6%AC%EC%A0%80%EB%B8%8C%2028cm
+trace: requests:http_403,curl:http_403,fetcher:http_403,playwright:http_403,dynamic:http_403,stealth:http_403
+method: None
+status: 403
+
